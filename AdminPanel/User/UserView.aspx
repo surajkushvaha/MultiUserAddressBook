@@ -13,29 +13,29 @@
 
         <h2 class="text-center mt-2">Your Profile</h2>
         <div class="row my-4">
-            <asp:Label ID="lblUserName" CssClass="font-weight-bold col-md-6" runat="server" Text="Username"></asp:Label>
+            <asp:Label ID="lblUserName" CssClass="fw-bold col-md-6" runat="server" Text="Username"></asp:Label>
             <asp:Label ID="lblShowUserName" CssClass="font-italic col-md-6" runat="server" Text="Username"></asp:Label>
         </div>
         <div class="row my-4">
-            <asp:Label ID="lblDisplayName" CssClass="font-weight-bold col-md-6" runat="server"
+            <asp:Label ID="lblDisplayName" CssClass="fw-bold col-md-6" runat="server"
                 Text="Display Name"></asp:Label>
             <asp:Label ID="lblShowDisplayName" CssClass="font-italic col-md-6" runat="server"
                 Text="Display Name"></asp:Label>
         </div>
         <div class="row my-4">
-            <asp:Label ID="lblMobileNo" CssClass="font-weight-bold col-md-6" runat="server" Text="Mobile No"></asp:Label>
+            <asp:Label ID="lblMobileNo" CssClass="fw-bold col-md-6" runat="server" Text="Mobile No"></asp:Label>
             <asp:Label ID="lblShowMobileNo" CssClass="font-italic col-md-6" runat="server" Text="Mobile No"></asp:Label>
         </div>
         <div class="row my-4">
-            <asp:Label ID="lblAddress" CssClass="font-weight-bold col-md-6" runat="server" Text="Address"></asp:Label>
+            <asp:Label ID="lblAddress" CssClass="fw-bold col-md-6" runat="server" Text="Address"></asp:Label>
             <asp:Label ID="lblShowAddress" CssClass="font-italic col-md-6" runat="server" Text="Address"></asp:Label>
         </div>
         <div class="row my-4">
-            <asp:Label ID="lblCreation" CssClass="font-weight-bold col-md-6" runat="server" Text="Created On"></asp:Label>
+            <asp:Label ID="lblCreation" CssClass="fw-bold col-md-6" runat="server" Text="Created On"></asp:Label>
             <asp:Label ID="lblShowCreation" CssClass="font-italic col-md-6" runat="server" Text="Created On"></asp:Label>
         </div>
         <div class="row my-4">
-            <asp:Label ID="lblModification" CssClass="font-weight-bold col-md-6" runat="server"
+            <asp:Label ID="lblModification" CssClass="fw-bold col-md-6" runat="server"
                 Text="Modified On"></asp:Label>
             <asp:Label ID="lblShowModification" CssClass="font-italic col-md-6" runat="server"
                 Text="Modified On"></asp:Label>

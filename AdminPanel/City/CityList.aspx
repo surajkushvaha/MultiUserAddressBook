@@ -14,7 +14,7 @@
             <asp:Label ID="lblErrMsg" runat="server"
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
-        <div class="text-left table-responsive">
+        <div class="text-start table-responsive">
             <asp:GridView ID="gvCity" runat="server" OnRowCommand="gvCity_RowCommand">
                 <Columns>
                     <asp:TemplateField HeaderText="Delete">

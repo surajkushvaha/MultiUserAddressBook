@@ -74,6 +74,10 @@ public partial class AdminPanel_Contact_ContactAddEditPage : System.Web.UI.Page{
             {
                 strErrorMsg += "please upload a file <br/>";
             }
+            if (fuContactPhoto.HasFile && !ImageUpload.IsAllowed(fuContactPhoto.FileName))
+            {
+                strErrorMsg += "- Photo must be a JPG, PNG, GIF or WebP picture <br/>";
+            }
             bool flag = true;
             foreach (ListItem liContactCategoryID in cblContactCategoryID.Items)
             {
@@ -245,7 +249,7 @@ public partial class AdminPanel_Contact_ContactAddEditPage : System.Web.UI.Page{
             String strExtension = "";
             String strFileType = "";
             String strFileSize = "";
-            String userUniqueness = Session["UserID"].ToString().Trim() + "_" + Session["DisplayName"].ToString().Trim();
+            String userUniqueness = Session["UserID"].ToString().Trim() + "_User";
             String folderPath = "~/userContent/" + userUniqueness + "/";
             String abosoluteFolderPath = Server.MapPath(folderPath);
             #endregion Variables for photo

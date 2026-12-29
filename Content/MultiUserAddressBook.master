@@ -12,7 +12,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
     <link rel="stylesheet" href="CSS/StyleSheet.css" />
-    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
 
     <asp:ContentPlaceHolder ID="cphHead" runat="server">
         <title>Multi-User Addressbook | Darshan University</title>
@@ -32,7 +31,7 @@
                      <span class="text-danger "> AddressBook</span></h1>
 
             </div>
-            <div class="float-right d-flex justify-content-between align-items-center">
+            <div class="float-end d-flex justify-content-between align-items-center">
 
 
                 <div class="dropdown">
@@ -62,22 +61,22 @@
                 <nav class="justify-content-center">
                     <ul class="d-flex justify-content-around list-unstyled m-0">
                          <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/Home">Home</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/Home">Home</asp:HyperLink>
                         </li>
                         <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/Contact/List">Contact</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/Contact/List">Contact</asp:HyperLink>
                         </li>
                         <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/ContactCategory/List">Contact Category</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/ContactCategory/List">Contact Category</asp:HyperLink>
                         </li>
                         <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/City/List">City</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/City/List">City</asp:HyperLink>
                         </li>
                         <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/State/List">State</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/State/List">State</asp:HyperLink>
                         </li>
                         <li>
-                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger font-weight-bold" NavigateUrl="~/AdminPanel/Country/List">Country</asp:HyperLink>
+                            <asp:HyperLink runat="server" CssClass="text-decoration-none text-danger fw-bold" NavigateUrl="~/AdminPanel/Country/List">Country</asp:HyperLink>
                         </li>
                     </ul>
                 </nav>
@@ -91,7 +90,7 @@
         <section id="footer" class="d-flex flex-column justify-content-center align-items-center my-5">
             <div>
                 <small>Created by </small> <strong>190540107116 | Kushvaha Suraj</strong>
-                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger font-weight-bold">
+                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger fw-bold">
                     <div class="d-flex flex-row  justify-content-center">
                    <span class="material-icons">
 email

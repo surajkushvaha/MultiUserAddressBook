@@ -21,7 +21,7 @@
                 <asp:Image ID="imgDUlogo" runat="server" ImageUrl="~/Content/Images/DU-logo.svg" />
             </div>
             <div class="container text-center w-25 pt-2">
-                <h2 class="font-weight-bold text-danger">AddressBook</h2>
+                <h2 class="fw-bold text-danger">AddressBook</h2>
                 <h3>Sign in to AddressBook</h3>
             </div>
             <div class="container w-25 card shadowCard" style="background-color: rgba(0, 0, 254, 0.30)">
@@ -30,14 +30,14 @@
                         EnableViewState="False" Visible="False"></asp:Label>
                 </div>
                 <div class="d-flex flex-column my-4">
-                    <asp:Label ID="lblUserName" CssClass="font-weight-bold" runat="server" Text="Username"></asp:Label>
+                    <asp:Label ID="lblUserName" CssClass="fw-bold" runat="server" Text="Username"></asp:Label>
                     <asp:TextBox ID="txtUserName" CssClass="form-control" runat="server"></asp:TextBox>
                     <asp:RequiredFieldValidator ID="rfvUserName" runat="server"
                         ControlToValidate="txtUserName" Display="Dynamic"
                         ErrorMessage="Enter User Name" ForeColor="#FF5E5E" Font-Italic="True" ValidationGroup="vgLogin"></asp:RequiredFieldValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblPassword" CssClass="font-weight-bold" runat="server" Text="Password"></asp:Label>
+                    <asp:Label ID="lblPassword" CssClass="fw-bold" runat="server" Text="Password"></asp:Label>
                     <asp:TextBox ID="txtPassword" TextMode="Password" CssClass="form-control" runat="server"></asp:TextBox>
                     <asp:RequiredFieldValidator ID="rfvPassword" runat="server"
                         ControlToValidate="txtPassword" Display="Dynamic" ErrorMessage="Enter Password"
@@ -51,14 +51,14 @@
             <p class="container text-center w-25 mt-3 shadowCard" style="background-color: rgba(0, 0, 0, 0.30);
                 border-radius: 5px; padding: 10px; font-size: small; font-weight: 500">
                 <span>New to AddressBook ?</span>
-                <asp:HyperLink ID="hlNewUser" CssClass="text-decoration-none text-danger font-weight-bold"
+                <asp:HyperLink ID="hlNewUser" CssClass="text-decoration-none text-danger fw-bold"
                     runat="server" NavigateUrl="~/AdminPanel/Register">Create an Account</asp:HyperLink>
             </p>
         </section>
         <section id="footer" class="container text-center my-3">
             <div>
                 <small>Created by </small><strong>190540107116 | Kushvaha Suraj</strong>
-                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger font-weight-bold">
+                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger fw-bold">
                     <div class="d-flex flex-row  justify-content-center">
                         <span class="material-icons">email
                         </span>190540107116@darshan.ac.in

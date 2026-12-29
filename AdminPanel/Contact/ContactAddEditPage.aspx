@@ -30,7 +30,7 @@
         <div class="row p-2 justify-content-center">
 
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblCountryName" runat="server" Text="Country Name" CssClass="text-dark"></asp:Label>
 
@@ -50,7 +50,7 @@
         <div class="row p-2 justify-content-center">
 
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblState" runat="server" Text="State Name" CssClass="text-dark"></asp:Label>
 
@@ -68,7 +68,7 @@
 
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblCity" runat="server" Text="City Name" CssClass="text-dark"></asp:Label>
 
@@ -98,7 +98,7 @@
 
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblContactCategoryName" runat="server" Text="Contact Category Name"
                     CssClass="text-dark"></asp:Label>
@@ -114,7 +114,7 @@
         </div>
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblContactName" runat="server" Text="Contact Name" CssClass="text-dark"></asp:Label>
 
@@ -131,7 +131,7 @@
 
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblContactPhoto" runat="server" Text="Contact Photo" CssClass="text-dark"></asp:Label>
 
@@ -167,7 +167,7 @@
         </div>
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblContactNo" runat="server" Text="Contact No" CssClass="text-dark"></asp:Label>
 
@@ -212,7 +212,7 @@
         </div>
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblEmail" runat="server" Text="Email ID" CssClass="text-dark"></asp:Label>
 
@@ -243,7 +243,7 @@
         </div>
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                <sup class="text-danger font-weight-bold">*</sup>
+                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblAddress" runat="server" Text="Address" CssClass="text-dark"></asp:Label>
 

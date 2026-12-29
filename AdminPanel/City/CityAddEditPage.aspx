@@ -26,7 +26,7 @@ arrow_back
         
          <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                                <sup class="text-danger font-weight-bold">*</sup>
+                                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblStateName" runat="server" Text="State Name" CssClass="text-dark"></asp:Label>
             </div>
@@ -40,7 +40,7 @@ arrow_back
         </div>
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                                <sup class="text-danger font-weight-bold">*</sup>
+                                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblCityName" runat="server" Text="City Name" CssClass="text-dark"></asp:Label>
             </div>
