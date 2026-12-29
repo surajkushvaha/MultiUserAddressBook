@@ -26,7 +26,7 @@ arrow_back
 
         <div class="row p-2 justify-content-center">
             <div class="col-md-4 align-self-center">
-                                <sup class="text-danger font-weight-bold">*</sup>
+                                <sup class="text-danger fw-bold">*</sup>
 
                 <asp:Label ID="lblContactCategoryName" runat="server" Text="Contact Category Name"
                     CssClass="text-dark"></asp:Label>

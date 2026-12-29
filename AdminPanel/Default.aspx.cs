@@ -39,7 +39,7 @@ public partial class AdminPanel_Default : System.Web.UI.Page
         {
             strErrorMsg += "- Enter User Name </br>";
         }
-        if (txtUserName.Text.Trim() == "")
+        if (txtPassword.Text.Trim() == "")
         {
             strErrorMsg += "- Enter Password <br/>";
         }

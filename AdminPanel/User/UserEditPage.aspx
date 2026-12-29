@@ -19,7 +19,7 @@
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
         <div class="d-flex flex-column mt-4 mb-2">
-            <asp:Label ID="lblUserName" CssClass="font-weight-bold" runat="server" Text="Username"></asp:Label>
+            <asp:Label ID="lblUserName" CssClass="fw-bold" runat="server" Text="Username"></asp:Label>
             <asp:TextBox ID="txtUserName" CssClass="form-control" runat="server" pattern="^[a-z0-9_]*$"></asp:TextBox>
             <asp:RegularExpressionValidator ID="revUsername" runat="server"
                 ControlToValidate="txtUserName" Display="Dynamic"
@@ -33,14 +33,14 @@
         </div>
        
         <div class="d-flex flex-column  mb-2">
-            <asp:Label ID="lblDislayName" CssClass="font-weight-bold" runat="server" Text="Display Name"></asp:Label>
+            <asp:Label ID="lblDislayName" CssClass="fw-bold" runat="server" Text="Display Name"></asp:Label>
             <asp:TextBox ID="txtDisplayName" CssClass="form-control" runat="server"></asp:TextBox>
             <asp:RequiredFieldValidator ID="rfvDisplayName" runat="server"
                 ControlToValidate="txtDisplayName" Display="Dynamic"
                 ErrorMessage="Enter Display Name" Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
         </div>
         <div class="d-flex flex-column  mb-2">
-            <asp:Label ID="lblMobileNo" CssClass="font-weight-bold" runat="server" Text="Mobile No"></asp:Label>
+            <asp:Label ID="lblMobileNo" CssClass="fw-bold" runat="server" Text="Mobile No"></asp:Label>
             <asp:TextBox ID="txtMobileNo" CssClass="form-control" runat="server"></asp:TextBox>
             <asp:RegularExpressionValidator ID="revMobileNo" runat="server"
                 ControlToValidate="txtMobileNo" Display="Dynamic"
@@ -49,11 +49,11 @@
                 Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RegularExpressionValidator>
         </div>
         <div class="d-flex flex-column  mb-2">
-            <asp:Label ID="lblAddress" CssClass="font-weight-bold" runat="server" Text="Address"></asp:Label>
+            <asp:Label ID="lblAddress" CssClass="fw-bold" runat="server" Text="Address"></asp:Label>
             <asp:TextBox ID="txtAddress" TextMode="MultiLine" CssClass="form-control" runat="server"></asp:TextBox>
         </div>
          <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblPassword" CssClass="font-weight-bold" runat="server" Text="Password"></asp:Label>
+                    <asp:Label ID="lblPassword" CssClass="fw-bold" runat="server" Text="Password"></asp:Label>
                     <asp:TextBox ID="txtPassword" TextMode="Password" CssClass="form-control" runat="server"></asp:TextBox>
                      <asp:RequiredFieldValidator ID="rfvPassword" runat="server"
                         ErrorMessage="Enter Password to Edit Profile" ControlToValidate="txtPassword"
@@ -61,10 +61,10 @@
                         ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
                 </div>
         <div class="d-flex flex-column  mb-2">
-            <asp:Label ID="lblNewPassword" CssClass="font-weight-bold" runat="server" Text="New Password"></asp:Label>
+            <asp:Label ID="lblNewPassword" CssClass="fw-bold" runat="server" Text="New Password"></asp:Label>
             <asp:TextBox ID="txtNewPassword" TextMode="Password" CssClass="form-control" runat="server"></asp:TextBox>
             <asp:RegularExpressionValidator ID="revPassword" runat="server"
-                ControlToValidate="txtNewPassword" CssClass="font-weight-lighter"
+                ControlToValidate="txtNewPassword" CssClass="fw-lighter"
                 Display="Dynamic"
                 ErrorMessage="Minimum eight characters, at least one upper case English letter, one lower case English letter, one number and one special character &lt;br/&gt;"
                 ValidationExpression="^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$ %^&amp;*-+]).{8,}$"
@@ -72,7 +72,7 @@
             
         </div>
         <div class="d-flex flex-column  mb-2">
-            <asp:Label ID="lblConfirmPassword" CssClass="font-weight-bold" runat="server" Text="Confirm Password"></asp:Label>
+            <asp:Label ID="lblConfirmPassword" CssClass="fw-bold" runat="server" Text="Confirm Password"></asp:Label>
             <asp:TextBox ID="txtConfirmPassword" TextMode="Password" CssClass="form-control"
                 runat="server"></asp:TextBox>
             <asp:CompareValidator ID="cvConfirmPassword" runat="server"

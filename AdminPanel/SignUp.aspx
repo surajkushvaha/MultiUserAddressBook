@@ -22,7 +22,7 @@
             </div>
 
             <div class="container text-center w-25 pt-2">
-                <h2 class="font-weight-bold text-danger">AddressBook</h2>
+                <h2 class="fw-bold text-danger">AddressBook</h2>
                 <h3>Create New Account</h3>
             </div>
             <div class="container w-25 card shadowCard" style="background-color: rgba(0, 0, 254, 0.30)">
@@ -31,7 +31,7 @@
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
                 <div class="d-flex flex-column mt-4 mb-2">
-                    <asp:Label ID="lblUserName" CssClass="font-weight-bold" runat="server" Text="Username"></asp:Label>
+                    <asp:Label ID="lblUserName" CssClass="fw-bold" runat="server" Text="Username"></asp:Label>
                     <asp:TextBox ID="txtUserName" CssClass="form-control" runat="server"  pattern="^[a-z0-9_]*$"
                       ></asp:TextBox>
                     <asp:RegularExpressionValidator ID="revUsername" runat="server" 
@@ -45,10 +45,10 @@
                         ControlToValidate="txtUserName" Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblPassword" CssClass="font-weight-bold" runat="server" Text="Password"></asp:Label>
+                    <asp:Label ID="lblPassword" CssClass="fw-bold" runat="server" Text="Password"></asp:Label>
                     <asp:TextBox ID="txtPassword" TextMode="Password" CssClass="form-control" runat="server"></asp:TextBox>
                     <asp:RegularExpressionValidator ID="revPassword" runat="server" 
-                        ControlToValidate="txtPassword" CssClass="font-weight-lighter" 
+                        ControlToValidate="txtPassword" CssClass="fw-lighter" 
                         Display="Dynamic" 
                         ErrorMessage="Minimum eight characters, at least one upper case English letter, one lower case English letter, one number and one special character &lt;br/&gt;" 
                          
@@ -61,7 +61,7 @@
                         ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblConfirmPassword" CssClass="font-weight-bold" runat="server" Text="Confirm Password"></asp:Label>
+                    <asp:Label ID="lblConfirmPassword" CssClass="fw-bold" runat="server" Text="Confirm Password"></asp:Label>
                     <asp:TextBox ID="txtConfirmPassword" TextMode="Password" CssClass="form-control"
                         runat="server"></asp:TextBox>
                     <asp:CompareValidator ID="cvConfirmPassword" runat="server"
@@ -74,14 +74,14 @@
                         Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblDislayName" CssClass="font-weight-bold" runat="server" Text="Display Name"></asp:Label>
+                    <asp:Label ID="lblDislayName" CssClass="fw-bold" runat="server" Text="Display Name"></asp:Label>
                     <asp:TextBox ID="txtDisplayName" CssClass="form-control" runat="server"></asp:TextBox>
                     <asp:RequiredFieldValidator ID="rfvDisplayName" runat="server"
                         ControlToValidate="txtDisplayName" Display="Dynamic"
                         ErrorMessage="Enter Display Name" Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RequiredFieldValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblMobileNo" CssClass="font-weight-bold" runat="server" Text="Mobile No"></asp:Label>
+                    <asp:Label ID="lblMobileNo" CssClass="fw-bold" runat="server" Text="Mobile No"></asp:Label>
                     <asp:TextBox ID="txtMobileNo" CssClass="form-control" runat="server"></asp:TextBox>
                     <asp:RegularExpressionValidator ID="revMobileNo" runat="server" 
                         ControlToValidate="txtMobileNo" Display="Dynamic" 
@@ -91,7 +91,7 @@
                         Font-Italic="True" ForeColor="#FF5E5E" ValidationGroup="vgRegister"></asp:RegularExpressionValidator>
                 </div>
                 <div class="d-flex flex-column  mb-2">
-                    <asp:Label ID="lblAddress" CssClass="font-weight-bold" runat="server" Text="Address"></asp:Label>
+                    <asp:Label ID="lblAddress" CssClass="fw-bold" runat="server" Text="Address"></asp:Label>
                     <asp:TextBox ID="txtAddress" TextMode="MultiLine" CssClass="form-control" runat="server"></asp:TextBox>
                 </div>
                 <div class="d-flex flex-column my-3">
@@ -102,14 +102,14 @@
             <p class="container text-center w-25 mt-3 shadowCard" style="background-color: rgba(0, 0, 0, 0.30);
                 border-radius: 5px; padding: 10px; font-size: small; font-weight: 500">
                 <span>Already an User ?</span>
-                <asp:HyperLink ID="hlNewUser" CssClass="text-decoration-none text-danger font-weight-bold"
+                <asp:HyperLink ID="hlNewUser" CssClass="text-decoration-none text-danger fw-bold"
                     runat="server" NavigateUrl="~/AdminPanel/Login">Login to AddressBook</asp:HyperLink>
             </p>
         </section>
         <section id="footer" class="container text-center my-3">
             <div>
                 <small>Created by </small><strong>190540107116 | Kushvaha Suraj</strong>
-                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger font-weight-bold">
+                <a href="mailto:190540107116@darshan.ac.in" class="text-decoration-none text-danger fw-bold">
                     <div class="d-flex flex-row  justify-content-center">
                         <span class="material-icons">email
                         </span>190540107116@darshan.ac.in

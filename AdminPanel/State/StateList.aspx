@@ -16,7 +16,7 @@
                 EnableViewState="False" Visible="False"></asp:Label>
         </asp:Panel>
 
-        <div class="text-left table-responsive">
+        <div class="text-start table-responsive">
             <asp:GridView ID="gvState" runat="server" OnRowCommand="gvState_RowCommand">
                 <Columns>
 
